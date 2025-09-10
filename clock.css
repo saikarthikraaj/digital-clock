@@ -1,0 +1,26 @@
+body {
+    background-color: #000;
+    color: #0f0;
+    font-family: 'Courier New', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+}
+
+#clock {
+    font-size: 5rem;
+    font-weight: bold;
+    text-shadow: 0 0 10px #0f0;
+}
+
+#date {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
